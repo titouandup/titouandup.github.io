@@ -2,8 +2,8 @@
 const projets = [
   {
     titre: "Dashboard Homelab",
-    desc: "Page de supervision de mon homelab Proxmox : état des services, charge du serveur en direct et historique sur 24 h. Les mesures sont enregistrées toutes les 5 minutes par une tâche planifiée, puis affichées dans un graphique qui montre aussi les pannes.",
-    techs: ["PHP", "SQLite", "JavaScript", "Chart.js", "Docker", "cron"],
+    desc: "Page web publique qui supervise mon serveur maison : état des services, CPU / RAM / disque et, maintenant, température et humidité d'une pièce. Historique sur 24 h en SQLite, graphiques Chart.js, rafraîchissement automatique.",
+    techs: ["PHP", "JavaScript", "Docker", "API REST (Proxmox, Home Assistant)", "SQLite", "Chart.js"],
     lien: "https://github.com/titouandup/dashboard-homelab"
   },
   {
@@ -13,10 +13,10 @@ const projets = [
     lien: "https://github.com/titouandup/homelab"
   },
   {
-    titre: "Thermostat ESP32",
-    desc: "Thermostat connecté sur ESP32 : mesure de température, régulation du chauffage électrique, pilotage à distance via Home Assistant.",
-    techs: ["ESP32", "C/C++", "Home Assistant"],
-    lien: "https://github.com/titouandup"
+    titre: "Domotique",
+    desc: "Ma domotique perso sous Home Assistant (VM sur mon serveur Proxmox). Un ESP32-S3 sous ESPHome sert de proxy Bluetooth et remonte un thermomètre SwitchBot et des LED Govee. Tout en local, matériel à petit budget.",
+    techs: ["Home Assistant", "ESPHome", "ESP32-S3", "Bluetooth LE", "YAML", "Proxmox"],
+    lien: "https://github.com/titouandup/domotique"
   },
   {
     titre: "Station météo embarquée (3W)",
@@ -28,8 +28,9 @@ const projets = [
 
 const competences = [
   { categorie: "Langages", items: ["C", "C++", "JavaScript", "PHP", "HTML/CSS", "Bash"] },
-  { categorie: "Embarqué", items: ["STM32", "ESP32", "UART", "arm-none-eabi-gcc"] },
-  { categorie: "Système", items: ["Linux", "Proxmox", "Docker", "Git"] }
+  { categorie: "Embarqué", items: ["STM32", "ESP32", "UART", "arm-none-eabi-gcc", "IoT / domotique", "Home Assistant"] },
+  { categorie: "Système", items: ["Linux", "Proxmox", "Docker", "Git", "Cron"] },
+  { categorie: "Web & données", items: ["API REST", "JSON", "SQLite", "Chart.js"] }
 ];
 
 
