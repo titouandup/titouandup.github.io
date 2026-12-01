@@ -65,6 +65,17 @@ function carteCompetence(c) {
       </div>
     </article>`;
 }
+
+function carteFormation(f) {
+  return `
+    <article class="carte">
+      <div class="carte-contenu">
+        <h3>${f.titre}</h3>
+        <p>${f.organisme}</p>
+        <div class="techs">${badges([f.statut])}</div>
+      </div>
+    </article>`;
+}
  
 document.getElementById("liste-projets").innerHTML = projets.map(carteProjet).join("");
 document.getElementById("liste-competences").innerHTML = competences.map(carteCompetence).join("");
