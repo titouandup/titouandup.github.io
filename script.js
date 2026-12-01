@@ -33,6 +33,11 @@ const competences = [
   { categorie: "Web & données", items: ["API REST", "JSON", "SQLite", "Chart.js"] }
 ];
 
+const formations = [
+  { titre: "Docker → Kubernetes", organisme: "Coddy", statut: "en cours" },
+  { titre: "Pandas", organisme: "Kaggle", statut: "en cours" }
+];
+
 
 function badges(techs) {
   return techs.map((t) => `<span class="badge">${t}</span>`).join("");
