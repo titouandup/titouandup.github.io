@@ -79,4 +79,5 @@ function carteFormation(f) {
  
 document.getElementById("liste-projets").innerHTML = projets.map(carteProjet).join("");
 document.getElementById("liste-competences").innerHTML = competences.map(carteCompetence).join("");
+document.getElementById("liste-formations").innerHTML = formations.map(carteFormation).join("");
  
