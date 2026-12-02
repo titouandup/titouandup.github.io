@@ -247,17 +247,37 @@ article a {
   padding: 1.5rem 0;
 }
 
-.carte img {
-  display: block;
-  width: 100%;
-  max-width: 240px;
-  height: auto;
-  margin-bottom: 1.25rem;
+.carte h3 {
+  margin-bottom: 0.75rem;
+}
+
+/* Carte avec image : texte à gauche, image à droite sur toute la hauteur */
+.avec-image {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.avec-image .carte-contenu {
+  flex: 1;
+  min-width: 0;
+}
+
+.avec-image img {
+  width: 180px;
+  align-self: stretch;
+  object-fit: cover;
   border: 1px solid var(--line);
 }
 
-.carte h3 {
-  margin-bottom: 0.75rem;
+@media (max-width: 600px) {
+  .avec-image {
+    flex-direction: column;
+  }
+
+  .avec-image img {
+    width: 100%;
+    height: 200px;
+  }
 }
 
 /* Section École */

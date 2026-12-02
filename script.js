@@ -47,14 +47,14 @@ function badges(techs) {
 
 function carteProjet(p) {
   return `
-    <article class="carte">
-      ${p.image ? `<img src="${p.image}" alt="${p.alt || p.titre}" loading="lazy">` : ""}
+    <article class="carte${p.image ? " avec-image" : ""}">
       <div class="carte-contenu">
         <h3>${p.titre}</h3>
         <p>${p.desc}</p>
         <div class="techs">${badges(p.techs)}</div>
         <a href="${p.lien}" target="_blank" rel="noopener noreferrer">Voir le code →</a>
       </div>
+      ${p.image ? `<img src="${p.image}" alt="${p.alt || p.titre}" loading="lazy">` : ""}
     </article>`;
 }
 
