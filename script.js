@@ -4,18 +4,24 @@ const projets = [
     titre: "Dashboard Homelab",
     desc: "Page web publique qui supervise mon serveur maison : état des services, CPU / RAM / disque et, maintenant, température et humidité d'une pièce. Historique sur 24 h en SQLite, graphiques Chart.js, rafraîchissement automatique.",
     techs: ["PHP", "JavaScript", "Docker", "API REST (Proxmox, Home Assistant)", "SQLite", "Chart.js"],
+    image: "img/dashboard-homelab.jpg",
+    alt: "Dashboard du homelab : usage CPU, RAM et disque, avec graphique sur les dernières 24 h",
     lien: "https://github.com/titouandup/dashboard-homelab"
   },
   {
     titre: "Homelab Proxmox",
     desc: "Serveur auto-hébergé sous Proxmox : streaming, photos, mots de passe, DNS filtrant et domotique, accessible à distance de façon sécurisée.",
     techs: ["Proxmox", "Linux", "Docker", "Tailscale", "Reverse proxy"],
+    image: "img/homelab-proxmox.jpg",
+    alt: "Interface Proxmox : conteneurs Jellyfin, AdGuard, Docker, Immich et VM Home Assistant",
     lien: "https://github.com/titouandup/homelab"
   },
   {
     titre: "Domotique",
     desc: "Ma domotique perso sous Home Assistant (VM sur mon serveur Proxmox). Un ESP32-S3 sous ESPHome sert de proxy Bluetooth et remonte un thermomètre SwitchBot et des LED Govee. Tout en local, matériel à petit budget.",
     techs: ["Home Assistant", "ESPHome", "ESP32-S3", "Bluetooth LE", "YAML", "Proxmox"],
+    image: "img/domotique.jpg",
+    alt: "Tableau de bord Home Assistant : température et humidité du salon, LED Govee et pièces de l'appartement",
     lien: "https://github.com/titouandup/domotique"
   },
   {

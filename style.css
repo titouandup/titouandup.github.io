@@ -251,9 +251,10 @@ article a {
   margin-bottom: 0.75rem;
 }
 
-/* Carte avec image : texte à gauche, image à droite sur toute la hauteur */
+/* Carte avec image : texte à gauche, image entière à droite */
 .avec-image {
   display: flex;
+  align-items: center;
   gap: 1.5rem;
 }
 
@@ -263,8 +264,9 @@ article a {
 }
 
 .avec-image img {
-  width: 180px;
-  align-self: stretch;
+  width: 40%;
+  height: auto;
+  max-height: 300px;
   object-fit: cover;
   border: 1px solid var(--line);
 }
@@ -276,7 +278,6 @@ article a {
 
   .avec-image img {
     width: 100%;
-    height: 200px;
   }
 }
 
