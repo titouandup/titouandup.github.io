@@ -247,6 +247,15 @@ article a {
   padding: 1.5rem 0;
 }
 
+.carte img {
+  display: block;
+  width: 100%;
+  max-width: 240px;
+  height: auto;
+  margin-bottom: 1.25rem;
+  border: 1px solid var(--line);
+}
+
 .carte h3 {
   margin-bottom: 0.75rem;
 }

@@ -22,6 +22,8 @@ const projets = [
     titre: "Station météo embarquée (3W)",
     desc: "Station météo complète sur STM32 : capteurs, position GPS (trames NMEA en UART), horodatage RTC, enregistrement sur carte SD, modes de fonctionnement gérés par boutons et LED.",
     techs: ["STM32", "C", "UART", "GPS", "Carte SD", "RTC"],
+    image: "img/station-meteo.jpg",
+    alt: "Composants de la station météo : carte STM32, capteurs, GPS, lecteur SD, LED et boutons",
     lien: "https://github.com/titouandup/StationMeteoSTM32"
   }
 ];
@@ -46,7 +48,7 @@ function badges(techs) {
 function carteProjet(p) {
   return `
     <article class="carte">
-      ${p.image ? `<img src="${p.image}" alt="${p.titre}">` : ""}
+      ${p.image ? `<img src="${p.image}" alt="${p.alt || p.titre}" loading="lazy">` : ""}
       <div class="carte-contenu">
         <h3>${p.titre}</h3>
         <p>${p.desc}</p>
