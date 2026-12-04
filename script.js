@@ -42,7 +42,8 @@ const competences = [
 ];
 
 const formations = [
-  { titre: "Docker → Kubernetes", organisme: "Coddy", statut: "en cours" },
+  { titre: "Terminal Introduction to Docker", organisme: "Coddy", statut: "obtenue (déc. 2026)", image: "img/certif-docker.jpg", alt: "Certificat Coddy Terminal Introduction to Docker" },
+  { titre: "Kubernetes", organisme: "Coddy", statut: "en cours" },
   { titre: "Pandas", organisme: "Kaggle", statut: "en cours" }
 ];
 
@@ -76,12 +77,13 @@ function carteCompetence(c) {
 
 function carteFormation(f) {
   return `
-    <article class="carte">
+    <article class="carte${f.image ? " avec-image" : ""}">
       <div class="carte-contenu">
         <h3>${f.titre}</h3>
         <p>${f.organisme}</p>
         <div class="techs">${badges([f.statut])}</div>
       </div>
+      ${f.image ? `<img src="${f.image}" alt="${f.alt || f.titre}" loading="lazy">` : ""}
     </article>`;
 }
  
