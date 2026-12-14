@@ -36,6 +36,8 @@ const projets = [
     titre: "Jeu de la vie (POO)",
     desc: "Jeu de la vie de Conway en C++17, en binôme, avec une règle polymorphe (patron Strategy) et deux affichages interchangeables : console (un fichier par itération) et graphique animé SFML. Mémoire gérée par RAII, entrées validées.",
     techs: ["C++17", "SFML", "POO", "Patron Strategy", "RAII", "Makefile"],
+    image: "img/jeu-de-la-vie.gif",
+    alt: "Animation du jeu de la vie de Conway",
     lien: "https://github.com/titouandup/jeu-de-la-vie"
   }
 ];
