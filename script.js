@@ -49,8 +49,8 @@ const competences = [
 
 const formations = [
   { titre: "Terminal Introduction to Docker", organisme: "Coddy", statut: "obtenue (déc. 2026)", image: "img/certif-docker.jpg", alt: "Certificat Coddy Terminal Introduction to Docker" },
-  { titre: "Kubernetes", organisme: "Coddy", statut: "en cours" },
-  { titre: "Pandas", organisme: "Kaggle", statut: "en cours" }
+  { titre: "Pandas", organisme: "Kaggle", statut: "obtenue (déc. 2026)", image: "img/certif-pandas.jpg", alt: "Certificat Kaggle Pandas" },
+  { titre: "Kubernetes", organisme: "Coddy", statut: "en cours" }
 ];
 
 
