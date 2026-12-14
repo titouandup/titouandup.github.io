@@ -31,6 +31,12 @@ const projets = [
     image: "img/station-meteo.jpg",
     alt: "Composants de la station météo : carte STM32, capteurs, GPS, lecteur SD, LED et boutons",
     lien: "https://github.com/titouandup/StationMeteoSTM32"
+  },
+  {
+    titre: "Jeu de la vie (POO)",
+    desc: "Jeu de la vie de Conway en C++17, en binôme, avec une règle polymorphe (patron Strategy) et deux affichages interchangeables : console (un fichier par itération) et graphique animé SFML. Mémoire gérée par RAII, entrées validées.",
+    techs: ["C++17", "SFML", "POO", "Patron Strategy", "RAII", "Makefile"],
+    lien: "https://github.com/titouandup/jeu-de-la-vie"
   }
 ];
 
